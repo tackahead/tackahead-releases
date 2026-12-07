@@ -1,11 +1,11 @@
 {
-  "version": "0.128.0",
-  "notes": "Nytt utseende. Välj Planera, Segla eller Analysera högst upp och se bara det du behöver just då. Nytt är också en detaljerad karta med vindkarta, Dela live så att andra kan följa båten, och besked när en ny version finns.",
-  "pub_date": "2026-12-06T20:21:52Z",
+  "version": "0.129.0",
+  "notes": "Rättade texter. Hjälpen använder knapparnas nya namn, och Dela live säger nu att även båtens namn skickas",
+  "pub_date": "2026-12-07T06:37:44Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFNwSmJPejNDeElaNU9VREhRekNLcWJJenZ3dVExVmRIWHJiakhwTHF0bFhQS096RldhY0ZRcEdlZGNHT2REOFhtRmZ4bTNMdEFOVkprSEJNQXc5OGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg4NTAzCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjguMApOb1RuSE90elB0NDlxRERnQ0RoZkliNVMvSmh0TlBnS0dLY25jejg4TU5jbG5iRmJ5WFNrdDY1RXplVjlvR1htczFOb05VczN4UE9UWFhNTmJpNEpEUT09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.128.0/TackAhead_Offshore_Routing_0.128.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFFmWVJVbzhSekU3WHQxM2ZpVmMySDhBNmdlaTJRR1I0b1kwL09VTjJibFoxK0ZLOVN4VkU2L3hTcXhJL3JWaGtHdlBIdXFqanFCUldxcjFJYnYzd0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI1NDU3CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjkuMAphZENVZDd0aVc0aFdiUWQ5ZGF1c3pxeHFabkoxa212K2krYmpwUndZWkhmb0pSalFEcmlkMjVyOVFQZDlFL3VPbmNCam9UZ3NPcnZnZUVNU3gzWHFEQT09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.129.0/TackAhead_Offshore_Routing_0.129.0_x64-setup.exe"
     }
   }
 }
