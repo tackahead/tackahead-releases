@@ -1,11 +1,11 @@
 {
-  "version": "0.128.0",
-  "notes": "Nytt utseende. Välj Planera, Segla eller Analysera högst upp och se bara det du behöver just då. Nytt är också en detaljerad karta med vindkarta, Dela live så att andra kan följa båten, och besked när en ny version finns.",
-  "pub_date": "2026-12-06T20:21:52Z",
+  "version": "0.133.0",
+  "notes": "Rutten räknas så långt prognosen räcker och visar var den tar slut. SignalK-adressen sparas, och appen ansluter själv vid start och igen om förbindelsen tappas. \"Sök efter uppdatering nu\" visar nu ett svar. Ny: exportera långfärdsloggen. Vindkartan färgar inte längre land. Bekräftelsefrågor (t.ex. Ta bort sparad bana) fungerar igen.",
+  "pub_date": "2026-12-09T21:40:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFNwSmJPejNDeElaNU9VREhRekNLcWJJenZ3dVExVmRIWHJiakhwTHF0bFhQS096RldhY0ZRcEdlZGNHT2REOFhtRmZ4bTNMdEFOVkprSEJNQXc5OGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg4NTAzCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMjguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjguMApOb1RuSE90elB0NDlxRERnQ0RoZkliNVMvSmh0TlBnS0dLY25jejg4TU5jbG5iRmJ5WFNrdDY1RXplVjlvR1htczFOb05VczN4UE9UWFhNTmJpNEpEUT09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.128.0/TackAhead_Offshore_Routing_0.128.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZGI2eEM0TGZDdzlZNnFmZ2lNejZkZ1NwVTdaODkwU1BRLzRVanFOc0QwWFo2NG14My9hUTY1MFQ5OTlXbWFWb04wRFhzQythOHEvU3VjOEJueUZTVHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUyMzk2CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMzMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMzMuMAptUUNiRXJHdWhuNjhxd1RSVlFBS1B1Q1ptUkd4ZHhRR2R0VDY3N1o3cUNCVnMrSVpINnFMVDdqZWFCeGNzaEwyZWxSUGlFUU84dm45K0d5K0FaY3FBUT09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.133.0/TackAhead_Offshore_Routing_0.133.0_x64-setup.exe"
     }
   }
 }
