@@ -1,11 +1,11 @@
 {
-  "version": "0.129.0",
-  "notes": "Rättade texter. Hjälpen använder knapparnas nya namn, och Dela live säger nu att även båtens namn skickas",
-  "pub_date": "2026-12-07T06:37:44Z",
+  "version": "0.133.0",
+  "notes": "Rutten räknas så långt prognosen räcker och visar var den tar slut. SignalK-adressen sparas, och appen ansluter själv vid start och igen om förbindelsen tappas. \"Sök efter uppdatering nu\" visar nu ett svar. Ny: exportera långfärdsloggen. Vindkartan färgar inte längre land. Bekräftelsefrågor (t.ex. Ta bort sparad bana) fungerar igen.",
+  "pub_date": "2026-12-09T21:40:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFFmWVJVbzhSekU3WHQxM2ZpVmMySDhBNmdlaTJRR1I0b1kwL09VTjJibFoxK0ZLOVN4VkU2L3hTcXhJL3JWaGtHdlBIdXFqanFCUldxcjFJYnYzd0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI1NDU3CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMjkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMjkuMAphZENVZDd0aVc0aFdiUWQ5ZGF1c3pxeHFabkoxa212K2krYmpwUndZWkhmb0pSalFEcmlkMjVyOVFQZDlFL3VPbmNCam9UZ3NPcnZnZUVNU3gzWHFEQT09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.129.0/TackAhead_Offshore_Routing_0.129.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZGI2eEM0TGZDdzlZNnFmZ2lNejZkZ1NwVTdaODkwU1BRLzRVanFOc0QwWFo2NG14My9hUTY1MFQ5OTlXbWFWb04wRFhzQythOHEvU3VjOEJueUZTVHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUyMzk2CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMzMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMzMuMAptUUNiRXJHdWhuNjhxd1RSVlFBS1B1Q1ptUkd4ZHhRR2R0VDY3N1o3cUNCVnMrSVpINnFMVDdqZWFCeGNzaEwyZWxSUGlFUU84dm45K0d5K0FaY3FBUT09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.133.0/TackAhead_Offshore_Routing_0.133.0_x64-setup.exe"
     }
   }
 }
