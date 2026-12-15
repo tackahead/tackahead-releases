@@ -1,11 +1,11 @@
 {
-  "version": "0.134.0",
-  "notes": "Vaktlarmet larmar inte längre för kortvariga vindhopp i svag vind eller när båten surfar, och jämför först när tio minuters vind har samlats in. Larmljudet låses upp när du slår på vaktlarmet, och appen säger till om ljudet inte kan spelas. Fart mot polar jämnas ut över 15 sekunder. Appen minns vald polar efter omstart. Rättat: Avbryt i frågan om att rensa långfärdsloggen raderade ändå loggen.",
-  "pub_date": "2026-12-12T10:12:45Z",
+  "version": "0.137.0",
+  "notes": "Rutten räknas nu bara där prognosen har vind, och appen säger om det var prognosens område eller tid som tog slut. Huvudprognosen hämtas för hela rutten, och du ser hur detaljerad den blir och hur mycket data det är innan du hämtar. ORC-sökningen går via TackAheads egen tjänst.",
+  "pub_date": "2026-12-15T21:59:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFU2M0c2Nm1CbzBrQVhrb2pZWEhDckpKZHhJRE15U0ZQZGQ5TDN0bG5paW1OamdKamlCL1QvTjNvVmVzMXVNdVB1YUUxaXNkS0M3eXJHTjN3NjZudkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDcwMzU3CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMzQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMzQuMAo3d0lPbHpiR1VweFU3T1FYMlYrSmN0cDQ0bHdvSHo5Zm5GelRXd21XWnlETDFxbGRkNHpqY2d4TWVVc2U1V21VSE9HUE5LUG1RTmR0T3RhTzR2c2tBQT09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.134.0/TackAhead_Offshore_Routing_0.134.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFlzNmVuT3hTc3A0U044bVRBRlF5NmltTlVFalFLVnVpSVc5YmE5LzhqRGhuc25TMkJYbnFoaW1NYmJRTTFYU3kvTjFKWU9Va1pXSURwNGNlc2VnMlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcxOTU1CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMzcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMzcuMApaanFya0R6MUp2YTNhREtTV2RPaFB2SjZTZkJ3NVVsdThMVEJQM3FrWm45ZVJNWGp1ZTJyM0VnMjdDc2JNcW0rZnVuL1QxSHdqemIzQjg4SEhPd0VEQT09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.137.0/TackAhead_Offshore_Routing_0.137.0_x64-setup.exe"
     }
   }
 }
