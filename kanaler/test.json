@@ -1,11 +1,11 @@
 {
-  "version": "0.137.0",
-  "notes": "Rutten räknas nu bara där prognosen har vind, och appen säger om det var prognosens område eller tid som tog slut. Huvudprognosen hämtas för hela rutten, och du ser hur detaljerad den blir och hur mycket data det är innan du hämtar. ORC-sökningen går via TackAheads egen tjänst.",
-  "pub_date": "2026-12-15T21:59:26Z",
+  "version": "0.138.0",
+  "notes": "Segla visar ärligt när data saknas: gamla instrumentvärden blir grå, vaktlarmet säger till när det inte får data och larmar om kontakten tappas. Du kan ange egen MMSI i båtprofilen, och sparade seglingar får sitt spår.",
+  "pub_date": "2026-12-16T19:36:52Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFlzNmVuT3hTc3A0U044bVRBRlF5NmltTlVFalFLVnVpSVc5YmE5LzhqRGhuc25TMkJYbnFoaW1NYmJRTTFYU3kvTjFKWU9Va1pXSURwNGNlc2VnMlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcxOTU1CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMzcuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMzcuMApaanFya0R6MUp2YTNhREtTV2RPaFB2SjZTZkJ3NVVsdThMVEJQM3FrWm45ZVJNWGp1ZTJyM0VnMjdDc2JNcW0rZnVuL1QxSHdqemIzQjg4SEhPd0VEQT09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.137.0/TackAhead_Offshore_Routing_0.137.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZGVEL0g5QlFXdDJpSjVBSXZuc1ZxTFcwYmx1QmZxTVVoMUJweEhuKzVWczVKcW5HanMreTl6VWhBUlBhUzdCbTdFdG9YdEV3MjBUOHpaVjV5eGFsNlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ5ODAyCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMzguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMzguMApqaDlYcnN0VDZTK3pHSlFFSVhPNkQ4T3pFdlJrMkM5SFRCb0RwamFOSVorRGMrWEFHaFE4TVZuT0g1RmxUbnd1TEx6OTgzdVhnOHZYcStDdUp4cWRCdz09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.138.0/TackAhead_Offshore_Routing_0.138.0_x64-setup.exe"
     }
   }
 }
