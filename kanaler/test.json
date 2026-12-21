@@ -1,11 +1,11 @@
 {
-  "version": "0.138.0",
-  "notes": "Segla visar ärligt när data saknas: gamla instrumentvärden blir grå, vaktlarmet säger till när det inte får data och larmar om kontakten tappas. Du kan ange egen MMSI i båtprofilen, och sparade seglingar får sitt spår.",
-  "pub_date": "2026-12-16T19:36:52Z",
+  "version": "0.139.0",
+  "notes": "Kollisionslarmet räknar nu bara på färska värden, både för din egen båt och för de andra fartygen. Står instrumentens fart still tar GPS:en över, och identifieras ett fartyg inte längre säger larmet det. Eget fartyg sparas i båtprofilen. Byts prognosen efter att rutten räknats säger ruttdetaljerna till, och tabellen behåller ruttens egen vind och avgångstid.",
+  "pub_date": "2026-12-21T21:48:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZGVEL0g5QlFXdDJpSjVBSXZuc1ZxTFcwYmx1QmZxTVVoMUJweEhuKzVWczVKcW5HanMreTl6VWhBUlBhUzdCbTdFdG9YdEV3MjBUOHpaVjV5eGFsNlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ5ODAyCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMzguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMzguMApqaDlYcnN0VDZTK3pHSlFFSVhPNkQ4T3pFdlJrMkM5SFRCb0RwamFOSVorRGMrWEFHaFE4TVZuT0g1RmxUbnd1TEx6OTgzdVhnOHZYcStDdUp4cWRCdz09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.138.0/TackAhead_Offshore_Routing_0.138.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZGZwWjlXdnp5WlF6azdtcDRZdnB1TUxFSzhKOTRSQjJCZGdPcXBaVnVDK1A5MWpwL3NoUTMrZVdOc0Nab2hENkxETzFKMlRPOC93WVpxSVN4SVdFb1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg5Njc2CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMzkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMzkuMAo0MEFmQ1hkQ0VCZnMva0grZFdHM1pwK1BxbFQydU8zUVdxUkpmMUlLelByOWIwMmhVRzhKZGNQeHFLZU80dlQwYVMxanFRVzd6MXpzZEtuMUdzaHpEUT09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.139.0/TackAhead_Offshore_Routing_0.139.0_x64-setup.exe"
     }
   }
 }
