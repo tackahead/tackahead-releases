@@ -1,11 +1,11 @@
 {
-  "version": "0.139.0",
-  "notes": "Kollisionslarmet räknar nu bara på färska värden, både för din egen båt och för de andra fartygen. Står instrumentens fart still tar GPS:en över, och identifieras ett fartyg inte längre säger larmet det. Eget fartyg sparas i båtprofilen. Byts prognosen efter att rutten räknats säger ruttdetaljerna till, och tabellen behåller ruttens egen vind och avgångstid.",
-  "pub_date": "2026-12-21T21:48:08Z",
+  "version": "0.141.0",
+  "notes": "Kollisionslarmet fungerar nu även när båten ligger still, ankrar eller driver. Logg och Dela live använder GPS:en när instrumentens position är gammal. Byter du båt byts polaren med, och ett projekt utan prognos öppnas utan förra resans väder. Märken nära land, som Visby och Mariehamn, går att runda med Undvik land; sista biten ritas prickad. ORC-import läser decimalkomma.",
+  "pub_date": "2026-12-23T21:05:31Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZGZwWjlXdnp5WlF6azdtcDRZdnB1TUxFSzhKOTRSQjJCZGdPcXBaVnVDK1A5MWpwL3NoUTMrZVdOc0Nab2hENkxETzFKMlRPOC93WVpxSVN4SVdFb1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODg5Njc2CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xMzkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xMzkuMAo0MEFmQ1hkQ0VCZnMva0grZFdHM1pwK1BxbFQydU8zUVdxUkpmMUlLelByOWIwMmhVRzhKZGNQeHFLZU80dlQwYVMxanFRVzd6MXpzZEtuMUdzaHpEUT09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.139.0/TackAhead_Offshore_Routing_0.139.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFdzMTJ5aU5jaXpwdm51aHdWS1VZa3dxSFpLZmVCM05aWFlLMUNGNUMwS0Y3VVExZjdLOU1wSFE1Rmg2QUVSWThoWFpJRjBOK2pkaFdvL3FvcHlibEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU5OTIxCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNDEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNDEuMApMWDVhb3E3cWloZGRJdndLWmF1SnJvY2JQZGtqWC94dFFPK1YwRVdualJ2WTBWbENETVVieUU0a3pXdWtVcmp5UmV3ZWY3N3JDRVFPVDVFWlV5aGlCQT09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.141.0/TackAhead_Offshore_Routing_0.141.0_x64-setup.exe"
     }
   }
 }
