@@ -1,11 +1,11 @@
 {
-  "version": "0.142.0",
-  "notes": "Tre steg visar vägen till din första rutt, och appen säger vad som saknas. En ny båt ärver inte längre förra båtens polar. Rutten säger till när den är räknad utan ström eller vågor. Vindpilarna visar som förval varifrån vinden kommer. Funktioner som inte är färdigprovade är märkta Under test. Appen har fått en ny ikon.",
-  "pub_date": "2026-12-25T00:05:18Z",
+  "version": "0.143.0",
+  "notes": "Kartan visar bara verkliga slag och gippar, med klockslag, och du kan dölja dem. Ruttdetaljer och förklaringen av rutten är på svenska. Ny båt och Ändra båt är nu två knappar, så att en ny båt aldrig skriver över den du har.",
+  "pub_date": "2026-12-25T15:06:09Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZGVxRDdWS2wvbXJDQ1NOcG90dWVsYzlVVzRwaG1TL1hHOFFaVTcrUjM1R0dTSXJSc0QxdGtxZE9td3R1MXJ0MWV3NWpSVzJOcnJIem52NzIvazdrZ0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU3MTA5CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNDIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNDIuMApGWGJxbXFxSEg1WWVtdFVUOTdXSXR2SExNZ1lmQmlqdkd2TVpkOVg2S3FnenRSdmV3RDcxeW40OVdXNUxDaTh3ME1vR1crMnBIcy85TmtBWnIzL3ZCdz09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.142.0/TackAhead_Offshore_Routing_0.142.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZGJSTC9kR3VqSS9Ldzh5eE4rUkhDcTNHRlJQYzc1WlFwTGxwT1ZKZGNqeWhNNXl1T1c5SktmeVhlTDIwT2JTUUJvVHJPZ3dWQkw4bWpNZ0RJWjVKQ3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjExMTYwCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNDMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNDMuMAozQ1JTZDdYdXZsdFFBZ3Z6UmpDTVVaM21wbytOMzV6YWVGalhYbUZTNlZHMGdvQlNoeVFjUHJaajFrRzM2WjJ3T0tOUVhQbzlXcHVPM1o2a1RabnlCUT09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.143.0/TackAhead_Offshore_Routing_0.143.0_x64-setup.exe"
     }
   }
 }
