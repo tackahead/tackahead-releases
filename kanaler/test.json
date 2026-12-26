@@ -1,11 +1,11 @@
 {
-  "version": "0.143.0",
-  "notes": "Kartan visar bara verkliga slag och gippar, med klockslag, och du kan dölja dem. Ruttdetaljer och förklaringen av rutten är på svenska. Ny båt och Ändra båt är nu två knappar, så att en ny båt aldrig skriver över den du har.",
-  "pub_date": "2026-12-25T15:06:09Z",
+  "version": "0.144.0",
+  "notes": "En polar som du nyss har lagt till räknas nu med full fart även på natten, så ankomsttiden stämmer bättre. Rutan Korrigerad tid är ersatt av en tydligare jämförelse med båtens mätbrev. Texten vid kustnära märken täcker inte längre märket.",
+  "pub_date": "2026-12-26T23:06:02Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZGJSTC9kR3VqSS9Ldzh5eE4rUkhDcTNHRlJQYzc1WlFwTGxwT1ZKZGNqeWhNNXl1T1c5SktmeVhlTDIwT2JTUUJvVHJPZ3dWQkw4bWpNZ0RJWjVKQ3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjExMTYwCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNDMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNDMuMAozQ1JTZDdYdXZsdFFBZ3Z6UmpDTVVaM21wbytOMzV6YWVGalhYbUZTNlZHMGdvQlNoeVFjUHJaajFrRzM2WjJ3T0tOUVhQbzlXcHVPM1o2a1RabnlCUT09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.143.0/TackAhead_Offshore_Routing_0.143.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFNJZmV3SFBXSWNneXM1ck0yMmZkTUhEalVEV3QxSFhDVU1DaURnaVIxcTZsT2dsTVB6dFNkak1BTWlsZkRRUjFCNmhYd0tkZzNtV3hxL1JPcnM0dFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI2MzUzCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNDQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNDQuMApURVllVzNDZWVKMU56Y0pGYTAyU2hNY2Y1bXIzY1lIUDZGMGhRclYwRlhRWGo5Y3B5UkZOUDRCVEFlcVVYcDVtOE9GM0Y4c2hTNXo2QVRTTG10VXZDdz09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.144.0/TackAhead_Offshore_Routing_0.144.0_x64-setup.exe"
     }
   }
 }
