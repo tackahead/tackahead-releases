@@ -1,11 +1,11 @@
 {
-  "version": "0.151.0",
-  "notes": "Med Börja segla startar du spåret, vaktlarmet och kartan med ett tryck, och rutten kan räknas om från båtens position. Kustlinjen i Östersjön och Kattegatt är mycket noggrannare. Vaktlarmet säger till när AIS saknas, försöker hålla skärmen tänd och larmar vid plötsligt fartfall även när trimlarmet är avstängt. Appen frågar innan en sparad polar, prognos eller strömfil tas bort. Fönstret öppnas maximerat.",
-  "pub_date": "2026-12-28T17:32:50Z",
+  "version": "0.152.0",
+  "notes": "Med Börja segla startar du spåret, vaktlarmet och kartan med ett tryck, och rutten kan räknas om från båtens position. Startar appen om mitt i en segling kommer märken, rutt och prognos tillbaka. Kustlinjen i Östersjön och Kattegatt är mycket noggrannare, och appen varnar tydligare när rutten går nära land. Båten kan hämtas från ORC direkt när du skapar den. Vaktlarmet säger till när AIS saknas eller när kontakten med ett fartyg i närheten bryts.",
+  "pub_date": "2026-12-29T17:21:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFVVVEhhcDVhamJPSDVYbktKcTdNQnpIUXpCeEt2SWxkS0tEUkZjak1DWDB4RnZSVkxBSkVjRFQ1VE1aTzZkTVhlUXZ6Sk0vZjU5aVVXVUR0WVBCeXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDc5MTYxCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNTEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNTEuMAozNXRhTkhOLzdkKytsMkVDSk5yZ2FWRXpubmliTTlwYjFLWHU0bXc3NjRMRGJydGI3TnIzcmJqSFAxQkM5MGgwY2NoZlk3dWdjcjBVVGdMQ1Z0cjdCQT09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.151.0/TackAhead_Offshore_Routing_0.151.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFlRZEloU2FHWkQ4bkU4Q2NNbzNjVWMwdVVuVDU3V1dqN0Jpd285eTA2amhsRlcxVno4R2c4ZnpVMERzWGdtODMwSjRzVnhneUhKcWFvVGorZWxnRlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY0ODU4CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNTIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNTIuMApKSFVZN3AydG1IVFgvQVNRVVFEYklWTnlxa2h5WmI0VWF1bVNsZWlLUnVNd2t4SHUwbXY5QWdkN0NIbmpra2w2aFZmNUNxN1RLRlFJVjVpMFJ1VWFEdz09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.152.0/TackAhead_Offshore_Routing_0.152.0_x64-setup.exe"
     }
   }
 }
