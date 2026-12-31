@@ -1,11 +1,11 @@
 {
-  "version": "0.153.0",
-  "notes": "En guide hjälper dig till din första rutt. Du kan hoppa över den och starta den igen från Hjälp, där det också finns en kort Kom igång. Efter en omstart mitt i en segling visas ankomsttid och sträcka direkt.",
-  "pub_date": "2026-12-30T21:22:14Z",
+  "version": "0.158.0",
+  "notes": "En guide hjälper dig till din första rutt. Kartan är lugnare när du planerar, och strategisidan anger rätt väderstreck. I Segla kan ni själva välja nästa märke, och rutorna för nästa ben visar vinkeln efter rundningen så att ni hinner förbereda segelbyte. AIS-varningen säger rätt om ni passerar för eller akter om det andra fartyget. Appen frågar innan den uppdateras under en segling.",
+  "pub_date": "2026-12-31T12:34:34Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFpXQlhoSUR4UE80OWhRUVl1NE9SemtrNkZGSy9KMTBwdHhXUUNLWHovOVJKTDhacytIeUhhZ2lZOWNEUjZZUkowQklKRytJZlJHKzMzNVNZMmFkUFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjY1NzIyCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNTMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNTMuMApuUnRMN2RhSmVkSjBsaHZtQm5TZElMRm5vMGVyTkF5eVZXcXNJUGlaazd1Vm5Vek1xUGVaUUlpZEFjbzNqSWdTZGp0RlFoRjJldGVObGZiRXRxeHFEQT09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.153.0/TackAhead_Offshore_Routing_0.153.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFVpd0Y3YXAweFg1RGZPeWkxaTNLTk9OM2ZGc2VOZm1yMTZtNnJJbnhaVDZ5TGQrYWxad3lscjhJUkJoc1RweldiUVA5bUxGemJldUZEWXdhRUZ6cmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIwNDUyCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNTguMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNTguMApwSEtDRGw0SEx5Vy9BdnVUOWcrWWRSV2NTRmFDazJyWVN2Ni9JMi9NZytYRldSdzcwdktGSkxraE01KzltS2Ewc0xuck1EN3l5UGFsZDNvOE4xczVDQT09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.158.0/TackAhead_Offshore_Routing_0.158.0_x64-setup.exe"
     }
   }
 }
