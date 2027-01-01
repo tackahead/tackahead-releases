@@ -1,11 +1,11 @@
 {
-  "version": "0.159.0",
-  "notes": "Kollisionslarmet räknar nu med var det andra fartyget är just nu, inte bara var det senast rapporterades. Siffrorna under segling är säkrare: rundade märken, strategisidan och tiden till nästa märke. Uppdatera gärna innan ni seglar vidare.",
-  "pub_date": "2027-01-01T09:58:29Z",
+  "version": "0.161.0",
+  "notes": "Skärmen är lugnare. Ankomsten, varningarna och nästa steg syns direkt. Vädret är enklare att hämta, och du kan jämföra med valfri modell. När rutten är klar visar appen om vädermodellerna är överens, var vägen delar sig och när du senast behöver bestämma dig.",
+  "pub_date": "2027-01-01T22:41:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFhZZ1ZnTkdrQlFvZkxKT2xrS1FEVlltVDBEelhQZkpXQlFCSlBteWlDRzhaQm5lb29jTTlUdFA4YitrQk1mWFdGbENOazhac3k0VXp4K2JEOGVuMEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk3NDg1CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNTkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNTkuMAozSEltVDAxQWJLRjlDdWtna0xuWVdLYzlHUDQvc1dCbFhuVkVnK3p3LzVrRzRYaTBqZU1peVB2bmFsZ1poSjNxd2dUSEhTa1lvdUo1VU1aWVYvT2NEdz09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.159.0/TackAhead_Offshore_Routing_0.159.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFlNVERhUVpyZHByOGRBZjNrNGtjSmFnM25Dd0h3NWR4OVQwaUFCR3hlV3kwVVFGemMzZnp1aGc0T05QWjJXdXk1V0JWN0htYVZ0aUNtQkl5NkxiMlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQzMjc5CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNjEuMApWWlNJMGNBNURLbGRFdFNHbFpQODNiRU9HVXdBSE1GNE9rS3VkVGxBdVFQNCsvZnlXcnZ3Q1NidjBjcytVV0I1ZnIyUXowdjl2aGFBeGtHb1NrQ2FDUT09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.161.0/TackAhead_Offshore_Routing_0.161.0_x64-setup.exe"
     }
   }
 }
