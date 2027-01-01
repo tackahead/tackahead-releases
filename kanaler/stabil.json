@@ -1,11 +1,11 @@
 {
-  "version": "0.144.0",
-  "notes": "En polar som du nyss har lagt till räknas nu med full fart även på natten, så ankomsttiden stämmer bättre. Rutan Korrigerad tid är ersatt av en tydligare jämförelse med båtens mätbrev. Texten vid kustnära märken täcker inte längre märket.",
-  "pub_date": "2026-12-26T23:06:02Z",
+  "version": "0.159.0",
+  "notes": "Kollisionslarmet räknar nu med var det andra fartyget är just nu, inte bara var det senast rapporterades. Siffrorna under segling är säkrare: rundade märken, strategisidan och tiden till nästa märke. Uppdatera gärna innan ni seglar vidare.",
+  "pub_date": "2027-01-01T09:58:29Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFNJZmV3SFBXSWNneXM1ck0yMmZkTUhEalVEV3QxSFhDVU1DaURnaVIxcTZsT2dsTVB6dFNkak1BTWlsZkRRUjFCNmhYd0tkZzNtV3hxL1JPcnM0dFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzI2MzUzCWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNDQuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNDQuMApURVllVzNDZWVKMU56Y0pGYTAyU2hNY2Y1bXIzY1lIUDZGMGhRclYwRlhRWGo5Y3B5UkZOUDRCVEFlcVVYcDVtOE9GM0Y4c2hTNXo2QVRTTG10VXZDdz09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.144.0/TackAhead_Offshore_Routing_0.144.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFhZZ1ZnTkdrQlFvZkxKT2xrS1FEVlltVDBEelhQZkpXQlFCSlBteWlDRzhaQm5lb29jTTlUdFA4YitrQk1mWFdGbENOazhac3k0VXp4K2JEOGVuMEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk3NDg1CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNTkuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNTkuMAozSEltVDAxQWJLRjlDdWtna0xuWVdLYzlHUDQvc1dCbFhuVkVnK3p3LzVrRzRYaTBqZU1peVB2bmFsZ1poSjNxd2dUSEhTa1lvdUo1VU1aWVYvT2NEdz09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.159.0/TackAhead_Offshore_Routing_0.159.0_x64-setup.exe"
     }
   }
 }
