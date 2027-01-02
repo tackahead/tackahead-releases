@@ -1,11 +1,11 @@
 {
-  "version": "0.161.0",
-  "notes": "Skärmen är lugnare. Ankomsten, varningarna och nästa steg syns direkt. Vädret är enklare att hämta, och du kan jämföra med valfri modell. När rutten är klar visar appen om vädermodellerna är överens, var vägen delar sig och när du senast behöver bestämma dig.",
-  "pub_date": "2027-01-01T22:41:30Z",
+  "version": "0.165.0",
+  "notes": "Vädret fyller nu kartan, inte bara området runt rutten. Sifferrutorna visas direkt när du börjar segla, och siffrorna är säkrare. Guiden lyser upp det du ska trycka på, ett steg i taget.",
+  "pub_date": "2027-01-02T10:29:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFlNVERhUVpyZHByOGRBZjNrNGtjSmFnM25Dd0h3NWR4OVQwaUFCR3hlV3kwVVFGemMzZnp1aGc0T05QWjJXdXk1V0JWN0htYVZ0aUNtQkl5NkxiMlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODQzMjc5CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNjEuMApWWlNJMGNBNURLbGRFdFNHbFpQODNiRU9HVXdBSE1GNE9rS3VkVGxBdVFQNCsvZnlXcnZ3Q1NidjBjcytVV0I1ZnIyUXowdjl2aGFBeGtHb1NrQ2FDUT09Cg==",
-      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.161.0/TackAhead_Offshore_Routing_0.161.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa3pVRHJRWlpsZFY4Y2lleWlSVnZza3B4Tk1qZzRTSmpCS0tRa21DSnl3QzlMdXVha20vMjBjSkRCQjZYMkdEL1pCdzhFdzQvQXpidGRoTmkxL01aWjJEWG1KZUx4TWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg1NzE5CWZpbGU6VGFja0FoZWFkIE9mZnNob3JlIFJvdXRpbmdfMC4xNjUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNjUuMApFYWZQN3VkWGF6NUc2ZVM0WVMxZVNMTHFZNmhlNWgyNmR5emY1NE9YQ2UyQUN1bUZiWElTc21ta1o1Y1pCT1dEYjVLRjYvTjkwREVXUGc3Y0JaWkRDQT09Cg==",
+      "url": "https://github.com/tackahead/tackahead-releases/releases/download/v0.165.0/TackAhead_Offshore_Routing_0.165.0_x64-setup.exe"
     }
   }
 }
